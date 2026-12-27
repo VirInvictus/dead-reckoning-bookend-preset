@@ -225,6 +225,11 @@ return {
             v_anchor = "bottom",
         },
     },
+    px_scale = 2.107,
+    px_screen = {
+        h = 1680,
+        w = 1264,
+    },
     schema_version = 5,
     text_color = {
         grey = 64,
